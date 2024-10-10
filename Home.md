@@ -24,9 +24,9 @@ It is highly recommended that you at least play through a round or two of the de
 For more in-depth information, select one of the sections below:
 
 * [[Core Components]]
-* [[Game Customization|Customization]]
+* [[Game Customization]]
 * [[Technical Reference]]
-* [[Frequently Asked Questions (FAQ)|FAQ]]
+* [[Frequently Asked Questions]]
 * [[Version History]]
-* [[Support & Contact Info|Contact]]
-* [[Licensing & Credits|Legal]]
+* [[Support & Contact Info]]
+* [[Licensing & Credits]]
