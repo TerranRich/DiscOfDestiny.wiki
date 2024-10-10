@@ -9,20 +9,20 @@ The Pegs are capsule-shaped static meshes that are placed dynamically around the
 ### Wheel Wedges
 The Wheel Wedges (or Spaces) are dynamic 2D static meshes that are generated during the `Initialize` custom event (itself called by the Game Mode when starting gameplay). The Construction event could not be used, as the Wedges themselves are actor blueprints and can only be rendered during runtime.
 
-The contents of each Wedge are stored as the `Wheel Spaces` array in the Wheel blueprint (see **Technical Reference** » ***Wheel*** » *Wheel Variables* below). This array consists of several (24 by default) *Wheel Space Data* Structs (`S_WheelSpaceData`), each of which consisting of 6 fields:
+The contents of each Wedge are stored as the `Wheel Spaces` array in the Wheel blueprint (see [[Technical Reference » Wheel Variables|Technical Reference#wheel-variables]]). This array consists of several (24 by default) *Wheel Space Data* Structs (`S_WheelSpaceData`), each of which consisting of 6 fields:
 * Space Text
 	* e.g. "BANKRUPT"
 * Background Color
 * Text Color
 * Action Type
-	* *Space Action Type* Enum value (see **Technical Reference** below for more information)
+	* *Space Action Type* Enum value (see [[Technical Reference » Space Action Types|Technical Reference#space-action-types]] for more information)
 * Money Value
 	* Usually the cash value of a money space, but can be used for custom Space Action Types and other behavior
 * Text World Size
 	* Relative float value that determines how large the text is rendered atop the Wheel Wedge
 
 ### Spinning
-When the player spins the Wheel, the `Spin` event in this blueprint is called. Here, the wheel is rotated by a random rotation (between 450° and 900°), which is handled by a Timeline with a hand-crafted curve that is meant to mimic the spinning of the wheel in the actual game show on which this project is based. Upon completion, the Wheel Pointer is referenced, so that the Wheel Wedge actor blueprint can be detected via line trace. Once detected, its Space Action Type is retrieved (see **Technical Reference** » ***Data*** » *Enums* below) and this data is passed on to the Game Mode (`GM_DiscOfDestiny`), which handles what happens upon landing on each type of Wheel Wedge.
+When the player spins the Wheel, the `Spin` event in this blueprint is called. Here, the wheel is rotated by a random rotation (between 450° and 900°), which is handled by a Timeline with a hand-crafted curve that is meant to mimic the spinning of the wheel in the actual game show on which this project is based. Upon completion, the Wheel Pointer is referenced, so that the Wheel Wedge actor blueprint can be detected via line trace. Once detected, its [[Space Action Type|Technical Reference#space-action-types]] is retrieved and this data is passed on to the Game Mode (`GM_DiscOfDestiny`), which handles what happens upon landing on each type of Wheel Wedge.
 
 In the rare case that the Wheel Wedge cannot be detected by the Wheel Pointer, an error message is printed to both the screen and the log, and the wheel is re-spun. Note that this should only happen if, say, the Wheel Pointer is too close to the Wheel and/or points too far away to detect the Wheel Wedge below the tip of the Pointer. This has never happened in my extensive playtests of the default game, but one can never be too sure.
 
