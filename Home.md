@@ -23,10 +23,10 @@ It is highly recommended that you at least play through a round or two of the de
 ## Read On...
 For more in-depth information, select one of the sections below:
 
-* Core Components
-* How to Customize
-* Technical Reference
-* Frequently Asked Questions (FAQ)
-* Version History
-* Support & Contact Info
-* Licensing & Credits
+* [[Core Components]]
+* [[Game Customization|Customization]]
+* [[Technical Reference]]
+* [[Frequently Asked Questions (FAQ)|FAQ]]
+* [[Version History]]
+* [[Support & Contact Info|Contact]]
+* [[Licensing & Credits|Legal]]
