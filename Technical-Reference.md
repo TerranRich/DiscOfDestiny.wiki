@@ -119,7 +119,7 @@ The project's Player Controller, `PC_DiscOfDestiny`, contains functionality and 
 ### Player Controller Variables
 | Variable Name | Type | Description |
 |:-------------:|:----:|-------------|
-| **Cameras** | Map of Camera Placements (Enum) (`E_CameraPlacements`) to Disc of Destiny CineCamera (`BP_GameCineCamera`) Object References | Stores all game camera objects in the game level, with the camera placement enum value as each key. See [[`E_CameraPlacements`|Technical Reference#camera-placements]] below for more information. |
+| **Cameras** | Map of Camera Placements (Enum) (`E_CameraPlacements`) to Disc of Destiny CineCamera (`BP_GameCineCamera`) Object References | Stores all game camera objects in the game level, with the camera placement enum value as each key. See [[Camera Placements|Technical Reference#camera-placements]] below for more information. |
 | **Active Camera** | Camera Placements (Enum) (`BP_GameCineCamera`) | Stores the camera placement that is currently the active view. |
 | **Player Objects** | Map of Integers to Game Contestant Actor (`BP_Contestant`) Object References | Stores a reference to each contestant actor present in the game level. |
 | **Player Text Colors** | Map of Integers to Linear Color Structures | Stores the text color for each player.<br><br><blockquote>**NOTE:** *Do* not *use this to set the color values. Do so in the Game Mode. See [[Game Mode|Technical Reference#game-mode]] above for more information.*</blockquote> |
