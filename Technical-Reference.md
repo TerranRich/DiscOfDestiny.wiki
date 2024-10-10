@@ -356,15 +356,19 @@ Each space on the wheel is represented by an instance of a Wheel Wedge, `BP_Whee
 ## Blueprint Interfaces
 To avoid resource-intensive references to the custom Game Mode, Game Instance, and Player Controller blueprints used in this project, Blueprint Interfaces are utilized instead. We also use BPIs for shared functionality that must be called on a number of separate objects — for example, Contestants, Message Widgets, and Wheel Wedges. The full list is below.
 
-### Game Contestant Functionality Interface — `BPI_ContestantFunctionality`
+### Game Contestant Functionality Interface
+**Name:** `BPI_ContestantFunctionality`
 * `Get Is Clapping`
 * `Get Is Currently Animating`
 
-### Game CineCamera Interface — `BPI_GameCineCameraFunctionality`
+### Game CineCamera Interface
+**Name:** `BPI_GameCineCameraFunctionality`
 * `Get Camera Label`
 * `Get Self Reference`
 
-### GameMode Core Functionality Interface — `BPI_GameModeCoreFunctionality`
+### GameMode Core Functionality Interface
+**Name:** `BPI_GameModeCoreFunctionality`
+
 **Events:**
 * `Begin New Round`
 * `Gameplay Level Loaded`
@@ -410,7 +414,9 @@ To avoid resource-intensive references to the custom Game Mode, Game Instance, a
 * `Get HUD`
 * `Update Player Amounts`
 
-### Letter Tile Behavior Interface — `BPI_LetterTileFunctionality`
+### Letter Tile Behavior Interface
+**Name:** `BPI_LetterTileFunctionality`
+
 **Behavior:**
 * `Clear Value`
 * `Hide Letter`
@@ -418,11 +424,15 @@ To avoid resource-intensive references to the custom Game Mode, Game Instance, a
 * `Reveal Letter`
 * `Set Tile Value`
 
-### Message Widget Functionality Interface — `BPI_MessageWidgetFunctionality`
+### Message Widget Functionality Interface
+**Name:** `BPI_MessageWidgetFunctionality`
+
 **Events:**
 * `Message Widget Displayed`
 
-### GameInstance Core Functionality Interface — `BPI_PersistentGameCoreFunctionality`
+### GameInstance Core Functionality Interface
+**Name:** `BPI_PersistentGameCoreFunctionality`
+
 **Main Menu:**
 * `Is Intro Song Playing?`
 * `Set Intro Song Playing State`
@@ -431,7 +441,9 @@ To avoid resource-intensive references to the custom Game Mode, Game Instance, a
 * `Get Fade Overlay Widget`
 * `Set Fade Overlay Widget`
 
-### Player Controller Functionality Interface — `BPI_PlayerControllerFunctionality`
+### Player Controller Functionality Interface
+**Name:** `BPI_PlayerControllerFunctionality`
+
 **Animation:**
 * `Trigger Animation Type`
 
@@ -445,7 +457,8 @@ To avoid resource-intensive references to the custom Game Mode, Game Instance, a
 **Players:**
 * `Get Player Objects`
 
-### Wheel Wedge ID Interface — `BPI_WheelWedgeIdentification`
+### Wheel Wedge ID Interface
+**Name:** `BPI_WheelWedgeIdentification`
 * `Get Index in Wheel`
 
 ## Data
@@ -453,7 +466,9 @@ To avoid resource-intensive references to the custom Game Mode, Game Instance, a
 ### Enums
 Most Enums here have a *-- none --* value, which is useful when using an Enum as a map key. The *-- none --* option should not be used for a key in your final product, but merely as a placeholder to allow you add new map elements, as Unreal does not allow duplicate keys for maps (nor should it).
 
-#### Camera Placements — `E_CameraPlacements`
+#### Camera Placements
+**Name:** `E_CameraPlacements`
+
 Each value here represents a Disc of Destiny CineCamera placed in the game level.
 * -- None --
 * Wheel, Angled
@@ -468,7 +483,9 @@ Each value here represents a Disc of Destiny CineCamera placed in the game level
 * DEBUG
  * *Useful for, say, looking up close at the Pointer*
 
-#### Game UI Message Widgets — `E_GameUIMessageWidgets`
+#### Game UI Message Widgets
+**Name:** `E_GameUIMessageWidgets`
+
 Each value corresponds to a User Widget starting with UI_ and ending with the Enum display name (e.g. GameOver → UI_GameOver).
 
 <dl>
@@ -508,10 +525,14 @@ Each value corresponds to a User Widget starting with UI_ and ending with the En
 	<dd>*Message: Game over! (show results, final total, prize(s), then let player choose Replay or Quit)*</dd>
 </dl>
 
-#### Letter Tile Characters — `E_LetterTileCharacters`
+#### Letter Tile Characters
+**Name:** `E_LetterTileCharacters`
+
 This is a list of possible letters and other characters, with way more symbols than needed (just in case you might want to utilize them and include them in puzzles with their own Letter Tile textures). These values are used as Row Names in the datatables for Letter Tile character strings (`DT_LetterTileCharacterStrings`) and textures (`DT_LetterTileCharacterTextures`).
 
-#### Player Animation Categories — `E_PlayerAnimationCategories`
+#### Player Animation Categories
+**Name:** `E_PlayerAnimationCategories`
+
 Useful for playing one random animation out of a categorized group.
 * -- none --
 * Greeting
@@ -523,13 +544,16 @@ Useful for playing one random animation out of a categorized group.
 * Celebrating, Small
 * Celebrating, Big
 
-#### Player Genders — `E_PlayerGenders`
+#### Player Genders
+**Name:** `E_PlayerGenders`
 * -- none -- — *(i.e. none selected)*
 * Male
 * Female
 * Ambiguous
 
-#### Puzzle Categories — `E_PuzzleCategories`
+#### Puzzle Categories
+**Name:** `E_PuzzleCategories`
+
 These are all taken from the real world game show and have all appeared as puzzle categories at least once.
 * -- none --
 * Around the House
@@ -584,7 +608,9 @@ These are all taken from the real world game show and have all appeared as puzzl
 * What Are You Wearing?
 * Where Are We Going?
 
-#### Space Action Types — `E_SpaceActionTypes`
+#### Space Action Types
+**Name:** `E_SpaceActionTypes`
+
 The *Space Action Types* Enum is a list of wheel space types, each of which can be handled separately (in the Game Mode's `Event Wheel Space Landed On` interface event). Among the following values, only *Money*, *Lose Turn*, and *Bankrupt* are handled by the default game, with the rest being planned for future updates. More can be added, then handled in the Game Mode blueprint — don't forget to refresh the *Switch on E_SpaceActionTypes* node afterward, though, first.
 
 The following list contains all of the wheel space types that are available to use.
@@ -613,11 +639,14 @@ The following list contains all of the wheel space types that are available to u
 </dl>
 
 ### Structs
-#### Letter Tile Character String Structure — `S_LetterTileCharacterString`
+#### Letter Tile Character String Structure
+**Name:** `S_LetterTileCharacterString`
 * **Character String** — *String*
-#### Letter Tile Character Texture Structure — `S_LetterTileCharacterTexture`
+#### Letter Tile Character Texture Structure
+**Name:** `S_LetterTileCharacterTexture`
 * **Character Texture** — *Texture*
-#### Letter Tile Data Structure — `S_LetterTileData`
+#### Letter Tile Data Structure
+**Name:** `S_LetterTileData`
 1. **Content** — *Letter Tile Characters Enum* (`E_LetterTileCharacters`)
 	* Content of this tile (e.g. *Letter-A* for "A", *Period* for ".")
 2. **Actor Ref** — *Letter Tile* (`BP_LetterTile`) *Object Reference*
@@ -629,10 +658,12 @@ The following list contains all of the wheel space types that are available to u
 5. **Row Index** — *Integer*
 	* Index of row in which tile appears
 
-#### Player Animations List Structure — `S_PlayerAnimationsList`
+#### Player Animations List Structure
+**Name:** `S_PlayerAnimationsList`
 * **Animations** — *Array: Anim Montages*
 
-#### Puzzle Answer Data Structure — `S_PuzzleAnswerData`
+#### Puzzle Answer Data Structure
+**Name:** `S_PuzzleAnswerData`
 1. **Category** — *Puzzle Categories Enum* (`E_PuzzleCategories`)
 2. **Answer** — *String*
 3. **Letter Count** — *Integer*
@@ -640,7 +671,8 @@ The following list contains all of the wheel space types that are available to u
 4. **Is Bonus?** — *Boolean*
 	* Is this puzzle short enough to be a Bonus (final round) Puzzle?
 
-#### Wheel Space Data Structure — `S_WheelSpaceData`
+#### Wheel Space Data Structure
+**Name:* `S_WheelSpaceData`
 1. **Space Text** — *Text*
 2. **Background Color** — *Linear Color*
 3. **Text Color** — *Linear Color*
@@ -649,17 +681,23 @@ The following list contains all of the wheel space types that are available to u
 6. **Text World Size** — *Float*
 
 ### Tables
-#### Letter Tile Character Strings Table — `DT_LetterTileCharacterStrings`
+#### Letter Tile Character Strings Table
+**Name:** `DT_LetterTileCharacterStrings`
+
 List of each allowed character's string.
 * Row Structure: `S_LetterTileCharacterString`
 * Number of Rows: **61**
 
-#### Letter Tile Character Textures Table — `DT_LetterTileCharacterTextures`
+#### Letter Tile Character Textures Table
+**Name:** `DT_LetterTileCharacterTextures`
+
 List of each allowed character's texture.
 * Row Structure: `S_LetterTileCharacterTexture`
 * Number of Rows: **57**
 
-#### Puzzle Answers Table — `DT_PuzzleAnswers`
+#### Puzzle Answers Table
+**Name:** `DT_PuzzleAnswers`
+
 List of all possible puzzle answers to choose from.
 * Row Structure: `S_PuzzleAnswerData`
 * Number of Rows: **79,006**
