@@ -55,7 +55,7 @@ Every UI except for the Main Menu is controlled by the *Display HUD* UI, where y
 The bottom-left "Pause Game" button demonstrates a working Pause Menu, complete with the ability to go back to the Main Menu screen, thus ending the current game.
 
 ### Message Widgets
-The user interface system in Disc of Destiny consists in part of a "Message Widget" system — a collection of User Widgets that implement the Message Widget Functionality blueprint interface, which allows for proper implementation into the Widget Switcher on the main Display HUD UI. When customizing any of the Message Widgets, keep intact any functionality within the `Message Widget Displayed` interface event as well as any UI element(s) referenced therein. See **Technical Reference** » ***User Interface*** below for more information on each individual UI widget.
+The user interface system in Disc of Destiny consists in part of a "Message Widget" system — a collection of User Widgets that implement the Message Widget Functionality blueprint interface, which allows for proper implementation into the Widget Switcher on the main Display HUD UI. When customizing any of the Message Widgets, keep intact any functionality within the `Message Widget Displayed` interface event as well as any UI element(s) referenced therein. See [[Technical Reference » User Interface|Technical Reference#user-interface]] for more information on each individual UI widget.
 
 ## Sounds & Music
 Any of the sound cues and background music can be customized by simply adding your own and replacing the references to the default sound and music. Here is a list of every occurrence of `Play Sound 2D`:
