@@ -1,4 +1,5 @@
-# Disc of Destiny Documentation
+Welcome to the official documentation for the Unreal Engine game system asset, ***Disc of Destiny***.
+
 **Disc of Destiny** is a complete game system made in Unreal Engine 5, that aims to replicate the overall look, fell, and experience of the popular syndicated TV game show _Wheel of Fortune_. The goal of this project is to provide an easily customizable, pre-built system for game developers to create their own versions of the _Wheel of Fortune_-style experience. This game system was built with Unreal Engine 5.4 and requires no plugins outside of the code provided within the project.
 
 ## Getting Started
