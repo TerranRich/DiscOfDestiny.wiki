@@ -1,9 +1,9 @@
 ## Main Sections
 
-* Core Components
-* How to Customize
-* Technical Reference
-* Frequently Asked Questions (FAQ)
-* Version History
-* Support & Contact Info
-* Licensing & Credits
+* [[Core Components]]
+* [[Game Customization|Customization]]
+* [[Technical Reference]]
+* [[Frequently Asked Questions (FAQ)|FAQ]]
+* [[Version History]]
+* [[Support & Contact Info|Contact]]
+* [[Licensing & Credits|Legal]]
