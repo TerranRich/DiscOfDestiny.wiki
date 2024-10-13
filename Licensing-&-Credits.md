@@ -1,3 +1,5 @@
+[[« Back to Home|Home]]
+
 ## Disclaimer
 No trademarked or copyrighted terms, logos, sound effects, music, or other materials have been used in the making of the *Disc of Destiny* game system. Everything used therein is either sourced from Creative Commons (CC0) or created in-house, and verified to be free of any copyright or trademark infringements. You are allowed to use anything and everything in this game system for your own legal purposes, including commercial use, under the Unreal Engine licensing terms and agreements.
 
