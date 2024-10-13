@@ -1,3 +1,4 @@
+[[« Back to Home|Home]]
 
 This section goes deeper into the technical details of the Disc of Destiny game system, explaining the blueprints, interfaces, and other core components that developers will interact with and possibly customize.
 
