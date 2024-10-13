@@ -1,3 +1,5 @@
+[[« Back to Home|Home]]
+
 The **core components** of the *Disc of Destiny* game project consist of the Wheel System and the Puzzle Board System. This page also contains an explanation of the flow of a typical playthrough.
 
 ## Wheel System
