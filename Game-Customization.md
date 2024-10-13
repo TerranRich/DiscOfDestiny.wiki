@@ -1,3 +1,5 @@
+[[« Back to Home|Home]]
+
 Customizing the experience of the default game that ships with the project is easy to do! The Wheel, Puzzle Board, UI, and other aspects can be changed or added to. Read on below.
 
 ## Wheel Customization
