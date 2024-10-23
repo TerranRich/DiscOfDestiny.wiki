@@ -1,6 +1,6 @@
 Welcome to the official documentation for the Unreal Engine game system asset, ***Disc of Destiny***.
 
-**Disc of Destiny** is a complete game system made in Unreal Engine 5, that aims to replicate the overall look, fell, and experience of the popular syndicated TV game show _Wheel of Fortune_. The goal of this project is to provide an easily customizable, pre-built system for game developers to create their own versions of the _Wheel of Fortune_-style experience. This game system was built with Unreal Engine 5.4 and requires no plugins outside of the code provided within the project.
+**[Disc of Destiny](https://www.fab.com/listings/1696fd9e-3b37-4741-b87a-8099006f7163)** is a complete game system made in Unreal Engine 5, that aims to replicate the overall look, fell, and experience of the popular syndicated TV game show _Wheel of Fortune_. The goal of this project is to provide an easily customizable, pre-built system for game developers to create their own versions of the _Wheel of Fortune_-style experience. This game system was built with Unreal Engine 5.4 and requires no plugins outside of the code provided within the project.
 
 ## Getting Started
 It is highly recommended that you at least play through a round or two of the default game in order to familiarize yourself with the general flow of gameplay and how everything fits together. To try out every single UI, here is a handy checklist of actions to try:
